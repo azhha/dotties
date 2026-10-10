@@ -1,0 +1,53 @@
+Turning an old lapton into a lab rat
+
+If you stumbled across this video, you have probably seen how other people refurbish
+some old business-class laptops like thinkpads, or, if you are lucky, some japanese
+alternatives. And i actually have one of this kind over there, but it is much older
+than others, which brings some baggage with it. So instead, we are gonna talk about
+this atrocity. It is a budget HP 250 g4 from 2013. And i think theres no greater
+purpose for it except for being my personal lab rat.
+
+
+#And a little bit of a backstory
+#to understand how did we end up here.
+#So, basically, my dad bought this laptop for personal use, but later he was given a
+#new one on his job, so this lil boy became obsolete and was just lying around for
+#some time. But when i was installing arch on my main machine for the first time,
+#i needed to have a wiki opened. So i decided to check how this fella is doing.
+#Long story short: not great.
+
+$Title card
+The Rat in Question
+This laptop (pause) is bad. And i really mean it. It has a duo-core intel celeron
+with built-in igpu and just 4gigs of ram, which is not great, but i`ve seen worse,
+you know. However, there are two major holdbacks: it has an old hdd and a fucking
+half-broken wifi card, which makes things so, so much more painful. So i think its 
+fair to say that im in for an interesting journey.
+
+Void (pause, denia`s ult animation on bg) linux (pause again, screenshot of a no-ai
+policy post on bg) was my choice of distribution for this bad boy. And i hear your
+Question: why void? Thats a fenomenal question, my friend. Welp, i`ve spent enough
+time on reddit to have a notion of (small pauses and going a bit faster with each bit)
+a debian user, of an ubuntu user, of an arch user, of a gentoo user, of a nix user,
+but i have absolutely no fucking clue how does a void user look like. It seams to
+me that everyone simply aknowledges the existance of this distribution, but just dont
+give a fuck. So im trying it myself.
+
+$The Beggining
+Installation process, like usual, was going smooth until it wasnt. Yeah, we are not
+even on the partitioning  scheme, yet somme cracks are starting to show. One crack
+for now, to be exact. Which is the wifi card. Remember what i told you about it?
+So in a live
+image it just didnt feel like connecting to anything, and i was left with just the
+base system on the installation. Initially i thought that maybe networkmanager just
+wanst in a mood that day, so i tried using wpa supplicant on the installed system,
+and it told me that my wifi card was turned off. So i went to my dad, and asked:
+"Hey, man, what the fu-", who also asked the same question, since on his system just
+a week before it was fine. So it turned out that this particular broadcom wifi card
+had a proprietary driver. "a bit of silence" Im an idiot.
+Moving on, (mini pause) the lab rat. Since i was here for experimenting, i decided
+to step aside from my beloved niri, and try something new, so (pause) mango (flawed
+mangoes surreal). Why mango? It just happens that i hate the redunduncy of hyprland`s
+config, so i chose the second best thing. And just look at this, and try telling me
+this isnt the cleanest WM config on the market. And yes, im running it shelless because
+i enjoy suffering.
