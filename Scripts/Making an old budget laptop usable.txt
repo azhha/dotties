@@ -55,5 +55,5 @@ And yes, im running it shelless because i enjoy suffering. And i also wanted to 
 working with matugen, which (pause) didnt end up well. And since I hate everything
 even remotely close to nautilus, and dolphin on shelles systems is in constant need
 of exorcism, yazi was looking like a pretty good option. (Takes a notebook and reads
-from it) And for the other boring stuff we got micro as a text editor, helium (about
+from it) And for the other boring stuff we got fish for the system shell, micro as a text editor, helium (about
 which we are having a talk in just a minute)
