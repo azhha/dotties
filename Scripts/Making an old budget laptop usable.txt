@@ -50,4 +50,5 @@ to step aside from my beloved niri, and try something new, so (pause) mango (fla
 mangoes surreal). Why mango? It just happens that i hate the redunduncy of hyprland`s
 config, so i chose the second best thing. And just look at this, and try telling me
 this isnt the cleanest WM config on the market. And yes, im running it shelless because
-i enjoy suffering.
+i enjoy suffering. And i also wanted to try working with matugen, which (pause) didnt
+end up well.
