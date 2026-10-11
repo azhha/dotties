@@ -45,10 +45,15 @@ and it told me that my wifi card was turned off. So i went to my dad, and asked:
 "Hey, man, what the fu-", who also asked the same question, since on his system just
 a week before it was fine. So it turned out that this particular broadcom wifi card
 had a proprietary driver. "a bit of silence" Im an idiot.
-Moving on, (mini pause) the lab rat. Since i was here for experimenting, i decided
-to step aside from my beloved niri, and try something new, so (pause) mango (flawed
-mangoes surreal). Why mango? It just happens that i hate the redunduncy of hyprland`s
-config, so i chose the second best thing. And just look at this, and try telling me
-this isnt the cleanest WM config on the market. And yes, im running it shelless because
-i enjoy suffering. And i also wanted to try working with matugen, which (pause) didnt
-end up well.
+Moving on, (mini pause) the lab rat.
+$The Setup (shrot title card)
+Since i was here for experimenting, i decided to step aside from my beloved niri, and
+try something new, so (pause) mango (flawed mangoes surreal). Why mango? It just
+happens that i hate the redunduncy of lua configs, so i chose the next best thing. And
+just look at this, and try telling me this isnt the cleanest WM config on the market.
+And yes, im running it shelless because i enjoy suffering. And i also wanted to try
+working with matugen, which (pause) didnt end up well. And since I hate everything
+even remotely close to nautilus, and dolphin on shelles systems is in constant need
+of exorcism, yazi was looking like a pretty good option. (Takes a notebook and reads
+from it) And for the other boring stuff we got micro as a text editor, helium (about
+which we are having a talk in just a minute)
