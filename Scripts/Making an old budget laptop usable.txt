@@ -49,11 +49,27 @@ Moving on, (mini pause) the lab rat.
 $The Setup (shrot title card)
 Since i was here for experimenting, i decided to step aside from my beloved niri, and
 try something new, so (pause) mango (flawed mangoes surreal). Why mango? It just
-happens that i hate the redunduncy of lua configs, so i chose the next best thing. And
-just look at this, and try telling me this isnt the cleanest WM config on the market.
-And yes, im running it shelless because i enjoy suffering. And i also wanted to try
-working with matugen, which (pause) didnt end up well. And since I hate everything
-even remotely close to nautilus, and dolphin on shelles systems is in constant need
+happens that i hate the redunduncy of lua configs, so i chose the next best thing.
+Just look at this, a thing of beauty, really. And yes, im running it shelless because i enjoy suffering. I also wanted to try
+working with matugen, which (pause) didnt end up well. Choosing file manager was a bit complicated,
+since I hate everything even remotely close to nautilus, and dolphin on shelles systems is in constant need
 of exorcism, yazi was looking like a pretty good option. (Takes a notebook and reads
-from it) And for the other boring stuff we got fish for the system shell, micro as a text editor, helium (about
-which we are having a talk in just a minute)
+from it) And for the other boring stuff we got fish for the system shell, ghostty,
+waybar, rofi, micro, helium (about which we are having a talk in just a minute) and gnome`s media suite.
+(Pause) So, helium. You are probably thinking right now: "eww, helium, so vanilla, try something
+interesting", and i wanted to try something interesting, but interesting didnt want to try ME.
+My initial choice was waterfox because i saw a random guy on reddit recommend it and i decided to
+give it a try. However, it was constantly during building process, and I really tried to research
+and fix this problem, but nothing helped. My second choice became ladybird, which (pause) i am 
+not even sure why i chose it. Unlike waterfox, the building process seemed fine, but remember what
+i said about this laptop`s hdd? Im not exaggerating whem i say its a dead man, because, i wish i was
+kidding right now, ladybird was building for 16 hours straight, and at some point the system just froze.
+I couldnt press anything, i couldnt go to another tty, it completely froze. And i dont know about you,
+but the last thing i want when 16-hour building process just froze my system is to run this again.
+So i sailed with a much more stable helium.
+$The so-called "ricing"
+I will be perfectly honest with you, im am not a big ricing guy. I love looking through configs
+and do a little bit of theming , but i have no idea, how to work with quickshell or even how to
+implement scripts into the environment. Theming ghostty, rofi and waybar went pretty smooth, except
+the fucking battery icon. Sometimes it just breakes, and changing the font doesnt seem to do much.
+
