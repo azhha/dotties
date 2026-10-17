@@ -70,6 +70,9 @@ So i sailed with a much more stable helium.
 $The so-called "ricing"
 I will be perfectly honest with you, im am not a big ricing guy. I love looking through configs
 and do a little bit of theming , but i have no idea, how to work with quickshell or even how to
-implement scripts into the environment. Theming ghostty, rofi and waybar went pretty smooth, except
-the fucking battery icon. Sometimes it just breakes, and changing the font doesnt seem to do much.
-
+implement scripts into the environment. Theming ghostty and rofi went pretty smooth. However,
+there was a bit of a fuckery with waybar. The battery icon goes crazy at times, and i
+tried different unicode fonts yet none of them fixed it. Besides, there is something
+we need to adress. something really BIG. Both Mango and Waybar wiki talk about
+mango-specific modules for workspaces, windows, language, (pause) but there are no
+mango-specific modules in the current waybar release.
