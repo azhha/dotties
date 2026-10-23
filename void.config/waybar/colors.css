@@ -1,0 +1,56 @@
+@define-color bg0 #130a24;
+@define-color bg1 #2e2742;
+@define-color bg2 #48445f;
+@define-color bg3 #63617d;
+@define-color bg4 #7e7e9a;
+@define-color bg5 #b3b8d5;
+@define-color bg6 #b3b8d5;
+@define-color bg7 #ced5f3;
+@define-color bg8 #130924;
+@define-color bg9 #241b38;
+@define-color bga #ced5f2;
+@define-color bgb #1e153b;
+@define-color bgc #1a0e35;
+@define-color bgd #271842;
+@define-color bge #250d3c;
+@define-color bgf #31335f;
+@define-color bg0h #ced5f3;
+@define-color bg0_h #ced5f3;
+@define-color grey0 #605c71;
+@define-color grey1 #7e7e9a;
+
+
+@define-color background #2e2742;
+@define-color foreground #ced5f3;
+@define-color cursor     #cabeff;
+@define-color fg0 #ced5f3;
+
+@define-color bgx #7b7b9d;
+
+@define-color fg #b3b8d5;
+
+@define-color red #ced5f3;
+@define-color orange #241b38;
+@define-color yellow #ced5f3;
+@define-color green #1e153b;
+@define-color aqua #1a0e35;
+@define-color blue #271842;
+
+@define-color red2 #3417d0;
+@define-color red3 #31335f;
+@define-color orange2 #241b38;
+
+
+@define-color purple #250d3c;
+@define-color grey2 #999bb8;
+
+
+@define-color accent #b3b8d5;
+@define-color accentc #ced5f3;
+@define-color surface0 #ced5f3;
+@define-color surface1 #2e2742;
+@define-color surface2 #48445f;
+@define-color cyan #1a0e35;
+@define-color text #e6e1e9;
+@define-color base #2e2742;
+@define-color magenta #250d3c;
