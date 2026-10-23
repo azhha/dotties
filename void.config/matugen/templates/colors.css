@@ -1,0 +1,79 @@
+<* if {{ is_dark_mode }} *>
+@define-color bg0 {{base16.base00.default.hex}};
+@define-color bg1 {{base16.base01.default.hex}};
+@define-color bg2 {{base16.base02.default.hex}};
+@define-color bg3 {{base16.base03.default.hex}};
+@define-color bg4 {{base16.base04.default.hex}};
+@define-color bg5 {{base16.base06.default.hex}};
+@define-color bg6 {{base16.base06.default.hex}};
+@define-color bg7 {{base16.base07.default.hex}};
+@define-color bg8 {{base16.base08.default.hex}};
+@define-color bg9 {{base16.base09.default.hex}};
+@define-color bga {{base16.base0a.default.hex}};
+@define-color bgb {{base16.base0b.default.hex}};
+@define-color bgc {{base16.base0c.default.hex}};
+@define-color bgd {{base16.base0d.default.hex}};
+@define-color bge {{base16.base0e.default.hex}};
+@define-color bgf {{base16.base0f.default.hex}};
+@define-color bg0h {{base16.base07.default.hex}};
+@define-color bg0_h {{base16.base07.default.hex}};
+@define-color grey0 {{colors.secondary.light.hex}};
+@define-color grey1 {{base16.base03.light.hex}};
+<* else *>
+@define-color bg0 {{base16.base01.default.hex}};
+@define-color bg1 {{base16.base03.dark.hex}};
+@define-color bg2 {{base16.base04.dark.hex}};
+@define-color bg3 {{base16.base05.dark.hex}};
+@define-color bg4 {{base16.base06.dark.hex}};
+@define-color bg5 {{base16.base07.dark.hex}};
+@define-color bg6 {{base16.base08.dark.hex}};
+@define-color bg7 {{base16.base09.dark.hex}};
+@define-color bg8 {{base16.base08.dark.hex}};
+@define-color bg9 {{base16.base09.dark.hex}};
+@define-color bga {{base16.base09.dark.hex}};
+@define-color bgb {{base16.base0a.dark.hex}};
+@define-color bgc {{base16.base0b.dark.hex}};
+@define-color bgd {{base16.base0c.dark.hex}};
+@define-color bge {{base16.base0d.dark.hex}};
+@define-color bgf {{base16.base0e.dark.hex}};
+@define-color bg10 {{base16.base0f.dark.hex}};
+@define-color bg0h  {{base16.base01.default.hex}};
+@define-color bg0_h {{base16.base01.default.hex}};
+@define-color grey0 {{colors.secondary.light.hex}};
+@define-color grey1 {{base16.base03.light.hex}};
+<* endif *>
+
+@define-color background {{base16.base01.default.hex}};
+@define-color foreground {{base16.base07.default.hex}};
+@define-color cursor     {{colors.primary.default.hex}};
+@define-color fg0 {{base16.base07.default.hex}};
+
+@define-color bgx {{base16.base04.default.hex | to_color | saturate: 2.3,hsl}};
+
+@define-color fg {{base16.base06.default.hex}};
+
+@define-color red {{base16.base07.default.hex}};
+@define-color orange {{base16.base09.default.hex}};
+@define-color yellow {{base16.base07.default.hex}};
+@define-color green {{base16.base0b.default.hex}};
+@define-color aqua {{base16.base0c.default.hex}};
+@define-color blue {{base16.base0d.default.hex}};
+
+@define-color red2 {{ colors.inverse_primary.default.hex | to_color | set_saturation: 80 }};
+@define-color red3 {{base16.base0f.default.hex}};
+@define-color orange2 {{base16.base09.light.hex}};
+
+
+@define-color purple {{base16.base0e.light.hex}};
+@define-color grey2 {{base16.base02.light.hex}};
+
+
+@define-color accent {{base16.base06.default.hex}};
+@define-color accentc {{base16.base07.default.hex}};
+@define-color surface0 {{base16.base07.default.hex}};
+@define-color surface1 {{base16.base01.default.hex}};
+@define-color surface2 {{base16.base02.default.hex}};
+@define-color cyan {{base16.base0c.default.hex}};
+@define-color text {{colors.on_surface.default.hex}};
+@define-color base {{base16.base01.default.hex}};
+@define-color magenta {{base16.base0e.default.hex}};
