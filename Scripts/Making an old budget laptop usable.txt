@@ -70,8 +70,8 @@ So i sailed with a much more stable helium.
 $The so-called "ricing"
 I will be perfectly honest with you, im am not a big ricing guy. I love looking through configs
 and do a little bit of theming , but i have no idea, how to work with quickshell or even how to
-implement scripts into the environment. Theming ghostty and rofi went pretty smooth. However,
-there was a bit of a fuckery with waybar. The battery icon goes crazy at times, and i
+implement scripts into the environment. Theming ghostty and rofi went pretty smooth. The whole environment eats about %%% ram.
+However, there was a bit of a fuckery with waybar. The battery icon goes crazy at times, and i
 tried different unicode fonts yet none of them fixed it. Besides, there is something
 we need to adress. something really BIG. Both Mango and Waybar wiki talk about
 mango-specific modules for workspaces, windows, language, (pause) but there are no
@@ -83,4 +83,21 @@ fps in indie games. And, to my surprise, it performed fairly decent, giving me a
 and not so stable 50-something fps in barony. However, i really wanted to do something a bit freaky: install
 zen kernel. It should be simple, right? Just create a local repository, copy kernel package, patch it with zen
 and done. Easy, right?  I mean, yeah, it would`ve been easy if not for kernel building breaking for 
-some reason. 
+some reason. And, just like with ladybird, it also took 16hours of waiting. So i decided to screw it for
+now, and just update the kernel fron 6.18 to 7.2
+And remember this? (So it turned out that this particular broadcom wifi card had a proprietary driver.)
+This driver, and to be exact, a module, was only supported on the old kernel. And here i was, with no
+zen kernel and no wifi, thinking, what had void linux been for the time i used it.
+
+Yeah, its finally a part where i talk about the whole void thing. And to be clear: im not going to
+rant about this philosophycal bullshit of "right" and "wrong" that linux shills brag about. I am just a guy, who likes linux,
+i dont really care. The only thing i care about it convenience. And void linux wasnt a great experience in this sense.
+First of all, (pause) x b p s. I guess this is what you get when you try to combine apt and pacman into one and
+fuck up big time along the way. I really dont understand why would you do that, when both of them are already doing
+their job great. Secondly, the void repo is pretty empty. If you hide all debug packages and packages of different versions
+of the same things, theres just not many of them. And i get it, a large reason for that is no-Ai policy, but at the end
+of the day, i just want to have most of things i need in one place, and not having to build them one by one. And finally,
+compatability, which gave me the biggest headache. Often times you build something from source, there will be an installation
+guide for each major distro, or, atleast, a list of dependencies. However, its not the case with void, because no one gives
+a fuck about it. And it just happens so that many libraries are named differently in different distributions, and you have
+to go look for them one at a time. So, at the end of it all, i decided to go back to the very start, and install arch. 
