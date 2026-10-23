@@ -75,4 +75,12 @@ there was a bit of a fuckery with waybar. The battery icon goes crazy at times, 
 tried different unicode fonts yet none of them fixed it. Besides, there is something
 we need to adress. something really BIG. Both Mango and Waybar wiki talk about
 mango-specific modules for workspaces, windows, language, (pause) but there are no
-mango-specific modules in the current waybar release.
+mango-specific modules in the current waybar release. Alright, enough yapping and lets
+talk about the system itself.
+$System. Performance
+To make it clear: my expectations of this laptop werent high, with the wish being a somewhat playable
+fps in indie games. And, to my surprise, it performed fairly decent, giving me a stable 60fps in balatro,
+and not so stable 50-something fps in barony. However, i really wanted to do something a bit freaky: install
+zen kernel. It should be simple, right? Just create a local repository, copy kernel package, patch it with zen
+and done. Easy, right?  I mean, yeah, it would`ve been easy if not for kernel building breaking for 
+some reason. 
