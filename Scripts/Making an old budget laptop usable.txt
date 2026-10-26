@@ -70,7 +70,8 @@ So i sailed with a much more stable helium.
 $The so-called "ricing"
 I will be perfectly honest with you, im am not a big ricing guy. I love looking through configs
 and do a little bit of theming , but i have no idea, how to work with quickshell or even how to
-implement scripts into the environment. Theming ghostty and rofi went pretty smooth. The whole environment eats about %%% ram.
+implement scripts into the environment. Theming ghostty and rofi went pretty smooth. The whole
+environment was eating about 200-300 ram, which is pretty decent, i think.
 However, there was a bit of a fuckery with waybar. The battery icon goes crazy at times, and i
 tried different unicode fonts yet none of them fixed it. Besides, there is something
 we need to adress. something really BIG. Both Mango and Waybar wiki talk about
@@ -91,7 +92,7 @@ zen kernel and no wifi, thinking, what had void linux been for the time i used i
 
 Yeah, its finally a part where i talk about the whole void thing. And to be clear: im not going to
 rant about this philosophycal bullshit of "right" and "wrong" that linux shills brag about. I am just a guy, who likes linux,
-i dont really care. The only thing i care about it convenience. And void linux wasnt a great experience in this sense.
+i dont really care. The only thing i care about is convenience. And void linux wasnt a great experience in this sense.
 First of all, (pause) x b p s. I guess this is what you get when you try to combine apt and pacman into one and
 fuck up big time along the way. I really dont understand why would you do that, when both of them are already doing
 their job great. Secondly, the void repo is pretty empty. If you hide all debug packages and packages of different versions
