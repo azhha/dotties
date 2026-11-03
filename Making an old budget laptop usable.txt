@@ -1,0 +1,136 @@
+Turning an old lapton into a lab rat
+
+If you stumbled across this video, you have probably seen how other people refurbish
+some old business-class laptops like thinkpads, or, if you are lucky, some japanese
+alternatives. And i actually have one of this kind over there, but it is much older
+than others, which brings some baggage with it. So instead, we are gonna talk about
+this atrocity. It is a budget HP 250 g4 from 2013. And i think theres no greater
+purpose for it except for being my personal lab rat.
+
+
+#And a little bit of a backstory
+#to understand how did we end up here.
+#So, basically, my dad bought this laptop for personal use, but later he was given a
+#new one on his job, so this lil boy became obsolete and was just lying around for
+#some time. But when i was installing arch on my main machine for the first time,
+#i needed to have a wiki opened. So i decided to check how this fella is doing.
+#Long story short: not great.
+
+$Title card
+The Rat in Question
+This laptop (pause) is bad. And i really mean it. It has a duo-core intel celeron
+with built-in igpu and just 4gigs of ram, which is not great, but i`ve seen worse,
+you know. However, there are two major holdbacks: it has an old hdd and a fucking
+half-broken wifi card, which makes things so, so much more painful. So i think its 
+fair to say that im in for an interesting journey.
+
+Void (pause, denia`s ult animation on bg) linux (pause again, screenshot of a no-ai
+policy post on bg) was my choice of distribution for this bad boy. And i hear your
+Question: why void? Thats a fenomenal question, my friend. Welp, i`ve spent enough
+time on reddit to have a notion of (small pauses and going a bit faster with each bit)
+a debian user, of an ubuntu user, of an arch user, of a gentoo user, of a nix user,
+but i have absolutely no fucking clue how does a void user look like. It seams to
+me that everyone simply aknowledges the existance of this distribution, but just dont
+give a fuck. So im trying it myself.
+
+$The Beggining
+Installation process, like usual, was going smooth until it wasnt. Yeah, we are not
+even on the partitioning  scheme, yet somme cracks are starting to show. One crack
+for now, to be exact. Which is the wifi card. Remember what i told you about it?
+So in a live
+image it just didnt feel like connecting to anything, and i was left with just the
+base system on the installation. Initially i thought that maybe networkmanager just
+wanst in a mood that day, so i tried using wpa supplicant on the installed system,
+and it told me that my wifi card was turned off. So i went to my dad, and asked:
+"Hey, man, what the fu-", who also asked the same question, since on his system just
+a week before it was fine. So it turned out that this particular broadcom wifi card
+had a proprietary driver. "a bit of silence" Im an idiot.
+Moving on, (mini pause) the lab rat.
+$The Setup (shrot title card)
+Since i was here for experimenting, i decided to step aside from my beloved niri, and
+try something new, so (pause) mango (flawed mangoes surreal). Why mango? It just
+happens that i hate the redunduncy of lua configs, so i chose the next best thing.
+Just look at this, a thing of beauty, really. And yes, im running it shelless because i enjoy suffering. I also wanted to try
+working with matugen, which (pause) didnt end up well. Choosing file manager was a bit complicated,
+since I hate everything even remotely close to nautilus, and dolphin on shelles systems is in constant need
+of exorcism, yazi was looking like a pretty good option. (Takes a notebook and reads
+from it) And for the other boring stuff we got fish for the system shell, ghostty,
+waybar, rofi, micro, helium (about which we are having a talk in just a minute) and gnome`s media suite.
+(Pause) So, helium. You are probably thinking right now: "eww, helium, so vanilla, try something
+interesting", and i wanted to try something interesting, but interesting didnt want to try ME.
+My initial choice was waterfox because i saw a random guy on reddit recommend it and i decided to
+give it a try. However, it was constantly during building process, and I really tried to research
+and fix this problem, but nothing helped. My second choice became ladybird, which (pause) i am 
+not even sure why i chose it. Unlike waterfox, the building process seemed fine, but remember what
+i said about this laptop`s hdd? Im not exaggerating whem i say its a dead man, because, i wish i was
+kidding right now, ladybird was building for 16 hours straight, and at some point the system just froze.
+I couldnt press anything, i couldnt go to another tty, it completely froze. And i dont know about you,
+but the last thing i want when 16-hour building process just froze my system is to run this again.
+So i sailed with a much more stable helium.
+$The so-called "ricing"
+I will be perfectly honest with you, im am not a big ricing guy. I love looking through configs
+and do a little bit of theming , but i have no idea, how to work with quickshell or even how to
+implement scripts into the environment. Theming ghostty and rofi went pretty smooth. The whole environment eats about %%% ram.
+However, there was a bit of a fuckery with waybar. The battery icon goes crazy at times, and i
+tried different unicode fonts yet none of them fixed it. Besides, there is something
+we need to adress. something really BIG. Both Mango and Waybar wiki talk about
+mango-specific modules for workspaces, windows, language, (pause) but there are no
+mango-specific modules in the current waybar release. Alright, enough yapping and lets
+talk about the system itself.
+$System. Performance
+To make it clear: my expectations of this laptop werent high, with the wish being a somewhat playable
+fps in indie games. And, to my surprise, it performed fairly decent, giving me a stable 60fps in balatro,
+and not so stable 50-something fps in barony. However, i really wanted to do something a bit freaky: install
+zen kernel. It should be simple, right? Just create a local repository, copy kernel package, patch it with zen
+and done. Easy, right?  I mean, yeah, it would`ve been easy if not for kernel building breaking for 
+some reason. And, just like with ladybird, it also took 16hours of waiting. So i decided to screw it for
+now, and just update the kernel fron 6.18 to 7.2
+And remember this? (So it turned out that this particular broadcom wifi card had a proprietary driver.)
+This driver, and to be exact, a module, was only supported on the old kernel. And here i was, with no
+zen kernel and no wifi, thinking, what had void linux been for the time i used it.
+
+Yeah, its finally a part where i talk about the whole void thing. And to be clear: im not going to
+rant about this philosophycal bullshit of "right" and "wrong" that linux shills brag about. I am just a guy, who likes linux,
+i dont really care. The only thing i care about it convenience. And void linux wasnt a great experience in this sense.
+First of all, (pause) x b p s. I guess this is what you get when you try to combine apt and pacman into one and
+fuck up big time along the way. I really dont understand why would you do that, when both of them are already doing
+their job great. Secondly, the void repo is pretty empty. If you hide all debug packages and packages of different versions
+of the same things, theres just not many of them. And i get it, a large reason for that is no-Ai policy, but at the end
+of the day, i just want to have most of things i need in one place, and not having to build them one by one. And finally,
+compatability, which gave me the biggest headache. Often times you build something from source, there will be an installation
+guide for each major distro, or, atleast, a list of dependencies. However, its not the case with void, because no one gives
+a fuck about it. And it just happens so that many libraries are named differently in different distributions, and you have
+to go look for them one at a time. On the other side, void`s performance has been pretty good, compared to other basic
+distros. This goes hand in hand with what i heard from the guys on voidlinux subreddit. And second good thing about
+this whole experience is the suite. Helium is absolutely THE fastest browser i`ve tried yet. Mango is pretty good
+for normies like me, who dont want to deal with overly redundunt configuration process.  However, theres one thing
+that doesnt sit with me quite well, and its yazi. Sure, its 100% faster than any gui file manager, but it so unintuitive
+and sometimes confusing to use, that i would much rather roll with my dear husband, midnight commander.
+
+ 
+So, since i hit a wall in void (mainly because of the fucking proprierary driver),
+i decided to go back to the very start, and give arch a go.
+Boom, scene change
+Alright, jadies and landlemans, im not fucking around anymore. Zen kernel, zram, umbriel with noctalia,
+performance governor. I also tried to do something with lact, but it didnt let me overclock my igpu in a laptop
+with passive cooling. Such a shame. Nontheless, pure performance became somewhat better, with framerate in barony getting
+up to 50-60. <instsert performance of other indie games, ramble about gpu not being utilized>
+
+Lets get back for a second, and talk about general environment performance. Umbriel, paired with noctalia, was taking
+about 500-600mb of ram and didnt really impact cpu performance. Considering how customizable noctalia is, it`s really
+nice to see how well optimized it is. 
+
+#get back to the initial scene
+We are back here for the most important part of this story. Is this really worth it? 
+Is it worth to daily drive void linux for a normie? Nope, however: was it a really fun experience? abso-fucking-lutely.
+If you are a well experience user, and you can actually make use of void`s great optimisation and all other somewhat cool
+stuff (inster commnets from reddit thread), then kudos to you, you will have a great time.
+Is it worth investing your time into a 13-with-something years old laptot with a dead hard drive to use? I dont really
+know. In the end, its a nice writing machine, and you can do some really basic video editing and gaming. However, the
+road to achieving this state is rather bouncy, mostly because of an old hdd, really bad cpu and a dogshit wifi card. 
+Is it worth to use shelless system on such machine for minimal resourse consumption? Unless you are really into it,
+and you know how to wright scripts for your system, its really not. With how lightweight shells are getting, excluding
+anything connected with quickshell, i think its worth to sacrifice 300mb of ram for a vastly configurable shell with
+so many options. 
+
+

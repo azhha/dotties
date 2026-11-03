@@ -101,4 +101,37 @@ of the day, i just want to have most of things i need in one place, and not havi
 compatability, which gave me the biggest headache. Often times you build something from source, there will be an installation
 guide for each major distro, or, atleast, a list of dependencies. However, its not the case with void, because no one gives
 a fuck about it. And it just happens so that many libraries are named differently in different distributions, and you have
-to go look for them one at a time. So, at the end of it all, i decided to go back to the very start, and give arch a go. 
+to go look for them one at a time. On the other side, void`s performance has been pretty good, compared to other basic
+distros. This goes hand in hand with what i heard from the guys on voidlinux subreddit. And second good thing about
+this whole experience is the suite. Helium is absolutely THE fastest browser i`ve tried yet. Mango is pretty good
+for normies like me, who dont want to deal with overly redundunt configuration process.  However, theres one thing
+that doesnt sit with me quite well, and its yazi. Sure, its 100% faster than any gui file manager, but it so unintuitive
+and sometimes confusing to use, that i would much rather roll with my dear husband, midnight commander.
+
+ 
+So, since i hit a wall in void (mainly because of the fucking proprierary driver),
+i decided to go back to the very start, and give arch a go.
+Boom, scene change
+Alright, jadies and landlemans, im not fucking around anymore. Zen kernel, zram, umbriel with noctalia,
+performance governor. I also tried to do something with lact, but it didnt let me overclock my igpu in a laptop
+with passive cooling. Such a shame. Nontheless, pure performance became somewhat better, with framerate in barony getting
+up to 50-60. <instsert performance of other indie games, ramble about gpu not being utilized>
+
+Lets get back for a second, and talk about general environment performance. Umbriel, paired with noctalia, was taking
+about 500-600mb of ram and didnt really impact cpu performance. Considering how customizable noctalia is, it`s really
+nice to see how well optimized it is. 
+
+#get back to the initial scene
+We are back here for the most important part of this story. Is this really worth it? 
+Is it worth to daily drive void linux for a normie? Nope, however: was it a really fun experience? abso-fucking-lutely.
+If you are a well experience user, and you can actually make use of void`s great optimisation and all other somewhat cool
+stuff (inster commnets from reddit thread), then kudos to you, you will have a great time.
+Is it worth investing your time into a 13-with-something years old laptot with a dead hard drive to use? I dont really
+know. In the end, its a nice writing machine, and you can do some really basic video editing and gaming. However, the
+road to achieving this state is rather bouncy, mostly because of an old hdd, really bad cpu and a dogshit wifi card. 
+Is it worth to use shelless system on such machine for minimal resourse consumption? Unless you are really into it,
+and you know how to wright scripts for your system, its really not. With how lightweight shells are getting, excluding
+anything connected with quickshell, i think its worth to sacrifice 300mb of ram for a vastly configurable shell with
+so many options. 
+
+
