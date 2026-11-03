@@ -29,9 +29,13 @@ policy post on bg) was my choice of distribution for this bad boy. And i hear yo
 Question: why void? Thats a fenomenal question, my friend. Welp, i`ve spent enough
 time on reddit to have a notion of (small pauses and going a bit faster with each bit)
 a debian user, of an ubuntu user, of an arch user, of a gentoo user, of a nix user,
-but i have absolutely no fucking clue how does a void user look like. It seams to
-me that everyone simply aknowledges the existance of this distribution, but just dont
-give a fuck. So im trying it myself.
+but i have absolutely no fucking clue how does a void user look like. There is literally no stereotypes about void users.
+It seams to me that everyone aknowledges the existance of this distribution, but just dont
+give a fuck. If you search for a void linux user experience on youtube, you will see find like three video.
+And the most popular one is from zei, whose lifestyle job is literally distrohopping.
+The second most popular video is also from a distrohopper. So I, as a settled arch user,
+will try to show the actual experience. Spoiler alert, the laptop had some other plans.
+And also, go watch this video from rootsh, its really great
 
 $The Beggining
 Installation process, like usual, was going smooth until it wasnt. Yeah, we are not
@@ -49,9 +53,9 @@ Moving on, (mini pause) the lab rat.
 $The Setup (shrot title card)
 Since i was here for experimenting, i decided to step aside from my beloved niri, and
 try something new, so (pause) mango (flawed mangoes surreal). Why mango? It just
-happens that i hate the redunduncy of lua configs, so i chose the next best thing.
-Just look at this, a thing of beauty, really. And yes, im running it shelless because i enjoy suffering. I also wanted to try
-working with matugen, which (pause) didnt end up well. Choosing file manager was a bit complicated,
+happens that i hate the redunduncy of hyperland`s lua config, so i chose the next best thing.
+Just look at this, a thing of beauty, really. And yes, im running it shelless. We doin` it raw, baby. I also tried
+working with matugen, which (pause) was a bit painful. Choosing file manager was a bit complicated,
 since I hate everything even remotely close to nautilus, and dolphin on shelles systems is in constant need
 of exorcism, yazi was looking like a pretty good option. (Takes a notebook and reads
 from it) And for the other boring stuff we got fish for the system shell, ghostty,
@@ -69,7 +73,7 @@ but the last thing i want when 16-hour building process just froze my system is 
 So i sailed with a much more stable helium.
 $The so-called "ricing"
 I will be perfectly honest with you, im am not a big ricing guy. I love looking through configs
-and do a little bit of theming , but i have no idea, how to work with quickshell or even how to
+and do a little bit of theming here and there, but i have no idea how to work with quickshell or even how to
 implement scripts into the environment. Theming ghostty and rofi went pretty smooth. The whole
 environment was eating about 200-300 ram, which is pretty decent, i think.
 However, there was a bit of a fuckery with waybar. The battery icon goes crazy at times, and i
@@ -91,7 +95,7 @@ This driver, and to be exact, a module, was only supported on the old kernel. An
 zen kernel and no wifi, thinking, what had void linux been for the time i used it.
 
 Yeah, its finally a part where i talk about the whole void thing. And to be clear: im not going to
-rant about this philosophycal bullshit of "right" and "wrong" that linux shills brag about. I am just a guy, who likes linux,
+rant about this phylosophycal bullshit of "right" and "wrong" that linux shills brag about. I am just a guy, who likes linux,
 i dont really care. The only thing i care about is convenience. And void linux wasnt a great experience in this sense.
 First of all, (pause) x b p s. I guess this is what you get when you try to combine apt and pacman into one and
 fuck up big time along the way. I really dont understand why would you do that, when both of them are already doing
@@ -102,14 +106,17 @@ compatability, which gave me the biggest headache. Often times you build somethi
 guide for each major distro, or, atleast, a list of dependencies. However, its not the case with void, because no one gives
 a fuck about it. And it just happens so that many libraries are named differently in different distributions, and you have
 to go look for them one at a time. On the other side, void`s performance has been pretty good, compared to other basic
-distros. This goes hand in hand with what i heard from the guys on voidlinux subreddit. And second good thing about
-this whole experience is the suite. Helium is absolutely THE fastest browser i`ve tried yet. Mango is pretty good
-for normies like me, who dont want to deal with overly redundunt configuration process.  However, theres one thing
-that doesnt sit with me quite well, and its yazi. Sure, its 100% faster than any gui file manager, but it so unintuitive
-and sometimes confusing to use, that i would much rather roll with my dear husband, midnight commander.
+distros. This goes hand in hand with what i heard from the guys on voidlinux subreddit. Another thing that got my interest is this (xbps-src).
+As far as I understand, its a really great tool, which lets you create and manage your own local package repository.
+And the last good thing about this whole experience was the suite. Helium is absolutely THE fastest browser i`ve tried yet. Mango is pretty good
+for normies like me, who dont want to deal with overly redundunt configuration process. Fish is fish, nothing extraordinary,
+autosuggestions are pretty helpful. Micro? Im a big micro fan. Its just like nano, but modern. Ghostty is rock solid, as always, and very easy to customize.
+However, theres one thing that doesnt sit with me quite well, and its yazi. Sure, its 100% faster than any gui file manager, but it so unintuitive
+and sometimes confusing to use, that i would much rather work with my dear husband, midnight commander. Oh, and rofi. I mean, its great if you can
+utilize its potential. I cant.
 
  
-So, since i hit a wall in void (mainly because of the fucking proprierary driver),
+So, (where were we) since i hit a wall in void (mainly because of the fucking proprierary driver),
 i decided to go back to the very start, and give arch a go.
 Boom, scene change
 Alright, jadies and landlemans, im not fucking around anymore. Zen kernel, zram, umbriel with noctalia,
@@ -131,7 +138,7 @@ know. In the end, its a nice writing machine, and you can do some really basic v
 road to achieving this state is rather bouncy, mostly because of an old hdd, really bad cpu and a dogshit wifi card. 
 Is it worth to use shelless system on such machine for minimal resourse consumption? Unless you are really into it,
 and you know how to wright scripts for your system, its really not. With how lightweight shells are getting, excluding
-anything connected with quickshell, i think its worth to sacrifice 300mb of ram for a vastly configurable shell with
-so many options. 
+anything connected with quickshell, i think its worth to sacrifice 200mb of ram for a vastly configurable shell, which
+will save you a few headaches 
 
 
