@@ -109,7 +109,8 @@ a fuck about it. And it just happens so that many libraries are named differentl
 to go look for them one at a time. On the other side, void`s performance has been pretty good, compared to other basic
 distros. This goes hand in hand with what i heard from the guys on voidlinux subreddit. Another thing that got my interest is this (xbps-src).
 As far as I understand, its a really great tool, which lets you create and manage your own local package repository.
-And the last good thing about this whole experience was the suite. Helium is absolutely THE fastest browser i`ve tried yet. Mango is pretty good
+And this is why i will probably try this distribution again at some point.
+The last good thing about this whole experience was the suite. Helium is absolutely THE fastest browser i`ve tried yet. Mango is pretty good
 for normies like me, who dont want to deal with overly redundunt configuration process. Fish is fish, nothing extraordinary,
 autosuggestions are pretty helpful. Micro? Im a big micro fan. Its just like nano, but modern. Ghostty is rock solid, as always, and very easy to customize.
 However, theres one thing that doesnt sit with me quite well, and its yazi. Sure, its 100% faster than any gui file manager, but it so unintuitive
@@ -139,7 +140,15 @@ know. In the end, its a nice writing machine, and you can do some really basic v
 road to achieving this state is rather bouncy, mostly because of an old hdd, really bad cpu and a dogshit wifi card. 
 Is it worth to use shelless system on such machine for minimal resourse consumption? Unless you are really into it,
 and you know how to wright scripts for your system, its really not. With how lightweight shells are getting, excluding
-anything connected with quickshell, i think its worth to sacrifice 200mb of ram for a vastly configurable shell, which
-will save you a few headaches 
+anything connected with quickshell, i think its worth to sacrifice 200mb of ram for a mediocrely configurable shell, which
+will save you a few headaches. And it doesnt have to be noctalia. I often see new light shells emerge on subreddits, and
+they`ve been getting better and better over the last 8 or so months. Its crazy how much progress can be achieved by just
+adding "make no mistakes" at the end of the prompt (sips).
+And finally, what should YOU do if you wanna work with laptop like this? Install i3 window manager, dont try to run
+games with even somewhat fine 3d graphics, especially from steam, because this fucker eats like 1.5g gigs of ram, and
+use it solely as a text machine. Laptops like this are pretty convenient for a basic document work at school for example.
+And thats why I started this whole thing: I need a laptop for my text-related work at school this year. The game performance
+is just a nice bonus to simply being a nice machine to write on. 
+
 
 
