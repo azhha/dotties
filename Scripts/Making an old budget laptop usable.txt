@@ -8,6 +8,13 @@ this atrocity. It is a budget HP 250 g4 from 2013. And i think theres no greater
 purpose for it except for being my personal lab rat to actually see what its capable of
 in the big 2026.
 
+Hey, I have somthing to tell you. You just got clickbaited. You may think that
+i will do something unusual with this laptop, but thats not really the case.
+Im calling it a lab rat because i can test new things for myself without involving
+my main machine. Even though i tried to do something interesting, like overclocking,
+but it was hardlocked by the bios, so dont set your expectations high. (pause)
+With that out of the way... ($title_card)
+
 
 #And a little bit of a backstory
 #to understand how did we end up here.
@@ -86,7 +93,10 @@ talk about the system itself.
 $System. Performance
 To make it clear: my expectations of this laptop werent high, with the wish being a somewhat playable
 fps in indie games. And, to my surprise, it performed fairly decent, giving me a stable 60fps in balatro,
-and not so stable 50-something fps in barony. However, i really wanted to do something a bit freaky: install
+and not so stable 50-something fps in barony. Shortly after i started working on this video, some guy on
+reddit with claude got league of legends playable on linux via macos emulation. I, as a former lol addict, decided to try it on my new lab rat.
+However, a - building this thing took like 14 hours, and b - this laptops igpu doesnt support vulkan 1.3, which is needed for indium. (shrug)
+At this point, i really wanted to do something a bit freaky: install
 zen kernel. It should be simple, right? Just create a local repository, copy kernel package, patch it with zen
 and done. Easy, right?  I mean, yeah, it would`ve been easy if not for kernel building breaking for 
 some reason. And, just like with ladybird, it also took 16hours of waiting. So i decided to screw it for
