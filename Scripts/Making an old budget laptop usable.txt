@@ -150,7 +150,7 @@ know. In the end, its a nice writing machine, and you can do some really basic v
 road to achieving this state is rather bouncy, mostly because of an old hdd, really bad cpu and a dogshit wifi card. 
 Is it worth to use shelless system on such machine for minimal resourse consumption? Unless you are really into it,
 and you know how to wright scripts for your system, its really not. With how lightweight shells are getting, excluding
-anything connected with quickshell, i think its worth to sacrifice 200mb of ram for a mediocrely configurable shell, which
+anything connected with quickshell, i think its worth to sacrifice 200mb of ram for a mediocrely (moderatly) configurable shell, which
 will save you a few headaches. And it doesnt have to be noctalia. I often see new light shells emerge on subreddits, and
 they`ve been getting better and better over the last 8 or so months. Its crazy how much progress can be achieved by just
 adding "make no mistakes" at the end of the prompt (sips).
