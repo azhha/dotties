@@ -1,0 +1,11 @@
+{
+  "colorscheme": "noctalia",
+  "clipboard": "external",
+  "hlsearch": true,
+  "savecursor": true,
+  "statusline": false,
+  "infobar": false,
+  "pluginchannels": [
+    "https://raw.githubusercontent.com/Neko-Box-Coder/unofficial-plugin-channel/main/channel.json"
+  ]
+}
