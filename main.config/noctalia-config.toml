@@ -1,0 +1,161 @@
+[audio]
+enable_overdrive = true
+sound_theme = "ocean"
+
+[bar]
+order = [ "default", "umbrBar" ]
+
+    [bar.default]
+    background_opacity = 0.29999999329447746
+    center = [ "control-center", "clock" ]
+    enabled = false
+    end = [ "tray", "notifications", "clipboard", "session" ]
+    margin_ends = 200
+    position = "left"
+    radius = 11
+    radius_top_left = 10
+    scale = 1.1000000089406967
+    start = [ "wallpaper", "workspaces", "media" ]
+    thickness = 31
+
+    [bar.umbrBar]
+    center = [ "control-center", "clock", "spacer_5", "date", "wallpaper" ]
+    end = [ "tray", "spacer_2", "clipboard", "spacer_3", "session" ]
+    font_family = "Oxanium"
+    margin_ends = 0
+    padding = 8
+    position = "left"
+    radius = 10
+    radius_bottom_left = 0
+    radius_top_left = 0
+    scale = 1.1000000089406967
+    start = [ "notifications", "workspaces", "media", "audio_visualizer" ]
+    thickness = 30
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 151.5
+    cy = 72.0
+    output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background = false
+        clock_style = "digital"
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@DP-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = []
+
+[shell]
+font_family = "Oxanium"
+polkit_agent = true
+settings_window_translucent = true
+
+    [shell.launcher]
+    width = 560
+
+[theme]
+builtin = "Noctalia"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-rainbow"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "qt", "umbriel" ]
+    community_ids = [ "discord", "micro", "fastfetch" ]
+
+[wallpaper]
+directory = "/run/media/rat/A4E89A07E899D83E/Arts"
+fill_mode = "fit"
+
+    [wallpaper.default]
+    path = "/run/media/rat/A4E89A07E899D83E/Arts/gordia3.jpg"
+
+    [wallpaper.last]
+    path = "/run/media/rat/A4E89A07E899D83E/Arts/gordia3.jpg"
+
+    [wallpaper.monitors.DP-2]
+    path = "/run/media/rat/A4E89A07E899D83E/Arts/gordia3.jpg"
+
+[widget.audio_visualizer]
+bands = 30
+width = 300
+
+[widget.clock]
+anchor = true
+capsule = false
+
+[widget.date]
+format = "{:%d %m}"
+
+[widget.media]
+scale = 0.9000000000000001
+
+[widget.spacer_2]
+length = 10
+type = "spacer"
+
+[widget.spacer_3]
+length = 10
+type = "spacer"
+
+[widget.spacer_5]
+custom_label = "⎯"
+length = 0
+type = "spacer"
+
+[widget.sysmon]
+enabled = false
+show_glyph = false
+stat = "ram_pct"
